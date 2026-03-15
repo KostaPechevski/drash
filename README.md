@@ -1,5 +1,7 @@
 # 🎨 Drash - Visual Artist Portfolio
 
+![Drash Portfolio Screenshot](screenshot.png)
+
 A premium, dark-themed personal brand website for Drash, a multidisciplinary visual artist based in Skopje. Features a sophisticated black and gold aesthetic showcasing work across tattoo, murals, illustration, and merch.
 
 ## ✨ Features
