@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Drash - Multidisciplinary visual artist in Skopje. Tattoo, murals, illustration, and limited merch collections.">
+    <title>Drash | Visual Artist - Skopje</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">
+                    <img src="logo.jpg" alt="Drash Tattoo Studio" class="logo-image">
+                </a>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link" data-en="Home" data-mk="Почетна">Home</a></li>
+                
+                <li class="dropdown">
+                    <a href="#services" class="nav-link dropdown-toggle" data-en="Services" data-mk="Услуги">Services</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#services" class="dropdown-link" data-en="Tattoo" data-mk="Тетоважа">Tattoo</a></li>
+                        <li><a href="#services" class="dropdown-link" data-en="Illustrations" data-mk="Илустрации">Illustrations</a></li>
+                        <li><a href="#services" class="dropdown-link" data-en="Murals" data-mk="Мурали">Murals</a></li>
+                    </ul>
+                </li>
+                
+                <li><a href="#services" class="nav-link" data-en="Merch" data-mk="Мерч">Merch</a></li>
+                <li><a href="#intro" class="nav-link" data-en="About Me" data-mk="За мене">About Me</a></li>
+                <li><a href="#contact" class="nav-link" data-en="Contact" data-mk="Контакт">Contact</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <a href="https://www.instagram.com/drash.tattoo.studio" target="_blank" rel="noopener noreferrer" class="nav-instagram" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" fill="currentColor"/>
+                    </svg>
+                </a>
+                
+                <div class="language-toggle">
+                    <button class="lang-btn" data-lang="en">EN</button>
+                    <span class="lang-separator">/</span>
+                    <button class="lang-btn active" data-lang="mk">MK</button>
+                </div>
+                
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-logo fade-in">
+                <img src="logo.jpg" alt="Drash">
+            </div>
+            <h1 class="hero-title fade-in" data-en="DRASH" data-mk="ДРАШ">DRASH</h1>
+            <p class="hero-subtitle fade-in" data-en="Visual Artist · Skopje" data-mk="Визуелен Уметник · Скопје">
+                Visual Artist · Skopje
+            </p>
+            <p class="hero-descriptor fade-in" data-en="Tattoo · Murals · Illustration · Graffiti" data-mk="Тетоважи · Мурали · Илустрација · Графити">
+                Tattoo · Murals · Illustration · Graffiti
+            </p>
+            <div class="hero-cta-group fade-in">
+                <a href="#work" class="btn-primary" data-en="Explore Work" data-mk="Погледни Работи">
+                    Explore Work
+                </a>
+                <a href="#contact" class="btn-instagram">
+                    <span data-en="Hire Me" data-mk="Ангажирај Ме">Hire Me</span>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Intro Section -->
+    <section id="intro" class="intro">
+        <div class="container">
+            <div class="section-divider"></div>
+            <div class="intro-content reveal">
+                <p class="intro-text" 
+                   data-en="Drash is a multidisciplinary visual artist based in Skopje, working across tattoo, street art, illustration and limited merch collections." 
+                   data-mk="Драш е мултидисциплинарен визуелен уметник од Скопје, кој работи во тетоважи, street art, илустрација и лимитирани merch колекции.">
+                    Drash is a multidisciplinary visual artist based in Skopje, working across tattoo, street art, illustration and limited merch collections.
+                </p>
+                <a href="#services" class="btn-intro" data-en="Find Out More" data-mk="Дознај Повеќе">Find Out More</a>
+            </div>
+            <div class="section-divider"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="what-i-do">
+        <div class="container">
+            <h2 class="section-title reveal" data-en="What I Do" data-mk="Што Работам">What I Do</h2>
+            
+            <div class="services-grid">
+                <div class="service-card tattoo reveal">
+                    <div class="overlay"></div>
+                    <div class="content">
+                        <h2 data-en="Tattoo" data-mk="Тетоважа">Tattoo</h2>
+                        <span class="explore" data-en="Explore →" data-mk="Истражи →">Explore →</span>
+                    </div>
+                </div>
+                
+                <div class="service-card murals reveal">
+                    <div class="overlay"></div>
+                    <div class="content">
+                        <h2 data-en="Murals" data-mk="Мурали">Murals</h2>
+                        <span class="explore" data-en="Explore →" data-mk="Истражи →">Explore →</span>
+                    </div>
+                </div>
+                
+                <div class="service-card illustration reveal">
+                    <div class="overlay"></div>
+                    <div class="content">
+                        <h2 data-en="Illustration" data-mk="Илустрација">Illustration</h2>
+                        <span class="explore" data-en="Explore →" data-mk="Истражи →">Explore →</span>
+                    </div>
+                </div>
+                
+                <div class="service-card merch reveal">
+                    <div class="overlay"></div>
+                    <div class="content">
+                        <h2>Merch</h2>
+                        <span class="explore" data-en="Explore →" data-mk="Истражи →">Explore →</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Work Section -->
+    <section id="work" class="portfolio">
+        <div class="container">
+            <h2 class="section-title reveal" data-en="Featured Work" data-mk="Истакнати Дела">Featured Work</h2>
+            
+            <!-- 
+                Portfolio images are loaded dynamically by JavaScript
+                To add/remove images:
+                1. Add numbered images (1.jpg, 2.jpg, etc.) to images/portfolio/
+                2. Update 'totalImages' variable in script.js (line ~227)
+                3. Refresh the page - done!
+            -->
+            <div class="portfolio-grid" id="portfolioGrid"></div>
+            
+            <div class="portfolio-btn-container">
+                <button id="showMoreBtn" class="btn-secondary" data-en="Show More" data-mk="Прикажи повеќе">Show More</button>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta" class="cta-section">
+        <div class="container">
+            <div class="cta-content reveal">
+                <h2 class="cta-title" data-en="Available for commissions and collaborations." data-mk="Достапен за нарачки и соработки.">
+                    Available for commissions and collaborations.
+                </h2>
+                <a href="#contact" class="btn-cta" data-en="Start a Collaboration" data-mk="Започни Соработка">Start a Collaboration</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-divider"></div>
+            
+            <h2 class="section-title reveal" data-en="Contact / Location" data-mk="Контакт / Локација">Contact / Location</h2>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info reveal">
+                    <div class="contact-item">
+                        <p class="contact-label">Phone</p>
+                        <p class="contact-value">+389 7X XXX XXX</p>
+                    </div>
+                    <div class="contact-item">
+                        <p class="contact-label">Instagram</p>
+                        <p class="contact-value">
+                            <a href="https://www.instagram.com/drash.tattoo.studio" target="_blank" rel="noopener noreferrer" class="contact-social-link">
+                                @drash.tattoo.studio
+                            </a>
+                        </p>
+                    </div>
+                    <div class="contact-item">
+                        <p class="contact-label">Location</p>
+                        <p class="contact-value" data-en="Blvd. Partizanski Odredi 82, Skopje 1000 (TC Antiko, Karposh 4)" data-mk="Бул. Партизански Одреди 82, Скопје 1000 (ТЦ Антико, Карпош 4)">
+                            Blvd. Partizanski Odredi 82, Skopje 1000 (TC Antiko, Karposh 4)
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-map reveal">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1043.2604530671208!2d21.383037816486468!3d42.005202783173154!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1354150023e281b5%3A0xb1539b28fb3a6d0d!2sDrash%20Tattoo%20Studio!5e1!3m2!1sen!2smk!4v1770906750376!5m2!1sen!2smk" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+            
+            <div class="section-divider"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-social">
+                <a href="https://www.instagram.com/drash.tattoo.studio" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" fill="currentColor"/>
+                    </svg>
+                </a>
+            </div>
+            <p class="footer-address" data-en="Blvd. Partizanski Odredi 82, Skopje 1000 (TC Antiko, Karposh 4)" data-mk="Бул. Партизански Одреди 82, Скопје 1000 (ТЦ Антико, Карпош 4)">
+                Blvd. Partizanski Odredi 82, Skopje 1000 (TC Antiko, Karposh 4)
+            </p>
+            <p class="footer-text" data-en="&copy; 2026 Drash. All rights reserved." data-mk="&copy; 2026 Drash. Сите права задржани.">&copy; 2026 Drash. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
